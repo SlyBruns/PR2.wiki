@@ -1,5 +1,3 @@
-Welcome to the PR2 wiki!
-https://github.com/Astori191/Last/wiki/Руководство-по.."База-данных-горелок".
 > # Введение 
 Добро пожаловать в краткое описание сей программы. База данных горелок написана на языке с++ в сервисе Cloud9. 
 
@@ -31,6 +29,6 @@ https://github.com/Astori191/Last/wiki/Руководство-по.."База-д
 ## Функция "Вызов справки" 
 Краткая информация по функциям и их работе. 
 
-> [GitHub Source](https://github.com/Astori191/Last/tree/master/PR2) 
+> [GitHub Source]
 
 # Конец
